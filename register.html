@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>THAI Register</title>
+</head>
+<body>
+<form method="post">
+<h2>Personal Information</h2>
+<p>Please fill the form in English only. Applicant must be above 2 years old.</p>
+<table width="750" cellspacing="15">
+<tr>
+  <td>
+  <label>Title</label><br>
+  <select name="title" required>
+    <option value="">Select Title</option>
+    <option>Mr.</option>
+    <option>Mrs.</option>
+    <option>Miss</option>
+    <option>Ms.</option>
+  </select>
+  </td>
+</tr>
+<tr>
+  <td>
+  <label>First and Middle Name (As in Passport)</label><br>
+  <input type="text" name="firstname" size="35" required>
+  </td>
+  <td>
+  <label>Last Name (As in Passport)</label><br>
+  <input type="text" name="lastname" size="35" required>
+  </td>
+</tr>
+<tr>
+  <td>
+  <label>Date of Birth</label><br>
+  <input type="date" name="birthdate" required>
+  </td>
+  <td>
+  <label>Mobile Number</label><br>
+  <select name="countrycode">
+    <option>+66</option>
+    <option>+1</option>
+    <option>+44</option>
+    <option>+81</option>
+  </select>
+  <input type="tel" name="phone" placeholder="123456789" required>
+  </td>
+</tr>
+<tr>
+  <td>
+  <label>Email</label><br>
+  <input type="email" name="email" size="35" placeholder="Example: thai@gmail.com" required>
+  </td>
+  <td>
+  <label>Confirm Email</label><br>
+  <input type="email" name="confirmemail" size="35" placeholder="Example: thai@gmail.com" required>
+  </td>
+</tr>
+<tr>
+  <td>
+  <label>Create Password</label><br>
+  <input type="password" name="password" size="35" minlength="8" maxlength="16" required>
+  </td>
+  <td>
+  <label>Confirm Password</label><br>
+  <input type="password" name="confirmpassword" size="35" minlength="8" maxlength="16" required>
+  </td>
+</tr>
+<tr>
+  <td colspan="2">
+  Password must contain
+  <ul>
+    <li>8-16 characters</li>
+    <li>At least 1 number (0-9)</li>
+    <li>At least 1 alphabet (a-z)</li>
+  </ul>
+  <h2>Marketing Preferences</h2>
+  <p>Please select the communications you wish to receive email. The consent can be changed or withdrawn anytime in your profile.</p>
+  <input type="checkbox" name="news"> I agree to receive News, and promotional offers from THAI
+  <br><br>
+  <hr>
+  <p>
+<input type="checkbox" name="accept" required>
+By signing up, I agree to THAI Terms and Conditions.To learn how THAI uses your personal data, please see our Privacy Notice.
+</p>
+</td>
+</tr>
+<tr>
+  <td colspan="2" align="right">
+  <button type="submit">Continue</button>
+  </td>
+</tr>
+</table>
+</form>
+</body>
+</html>
